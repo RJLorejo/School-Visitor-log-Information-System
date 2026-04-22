@@ -74,8 +74,8 @@ This system is intended for schools or educational institutions that require a s
  Installation Guide
 
 ```bash
-git clone https://github.com/yourusername/school-visitor-log-system.git
-cd school-visitor-log-system
+git clone https://github.com/RJLorejo/school-visitor-log-information-system.git
+cd school-visitor-log-information-system
 composer install
 npm install
 cp .env.example .env
